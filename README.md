@@ -1,4 +1,4 @@
-# 🎵 Aplikasi Playlist Musik (C++)
+# Aplikasi Playlist Musik (C++)
 
 Implementasi **Doubly Linked List**, **Queue**, dan **Stack** pada aplikasi playlist musik berbasis konsol (CLI), lengkap dengan fitur **Sorting** (Merge Sort), **Searching** (Linear Search), dan **Traversal** maju-mundur.
 
@@ -8,7 +8,7 @@ Proyek ini dibuat untuk memenuhi **Final Project UAS mata kuliah Struktur Data**
 
 ---
 
-## 📑 Daftar Isi
+## Daftar Isi
 
 - [Struktur Data yang Digunakan](#-struktur-data-yang-digunakan)
 - [Daftar Fitur](#-daftar-fitur)
@@ -22,7 +22,7 @@ Proyek ini dibuat untuk memenuhi **Final Project UAS mata kuliah Struktur Data**
 
 ---
 
-## 🧱 Struktur Data yang Digunakan
+## Struktur Data yang Digunakan
 
 | Struktur Data | Prinsip | Digunakan untuk |
 |---|---|---|
@@ -34,7 +34,7 @@ Setiap lagu menyimpan atribut: `id` (otomatis), `judul`, `artis`, dan `durasi` (
 
 ---
 
-## ✨ Daftar Fitur
+## Daftar Fitur
 
 | Menu | Fitur | Deskripsi | Algoritma / Struktur |
 |:---:|---|---|---|
@@ -61,7 +61,7 @@ Setiap lagu menyimpan atribut: `id` (otomatis), `judul`, `artis`, dan `durasi` (
 
 ---
 
-## 🛠️ Instalasi
+## Instalasi
 
 ### Kebutuhan
 
@@ -100,7 +100,7 @@ cd Playlist-Music-Struktur_Data
 
 ---
 
-## ▶️ Cara Menjalankan
+## Cara Menjalankan
 
 ### 1. Kompilasi
 
@@ -157,7 +157,7 @@ Pilih menu:
 
 ---
 
-## 📁 Struktur Folder
+## Struktur Folder
 
 ```
 Playlist-Music-Struktur_Data/
@@ -181,7 +181,7 @@ Playlist-Music-Struktur_Data/
 
 ---
 
-## 🎶 Data Awal (Dummy)
+## Data Awal (Dummy)
 
 | ID | Judul | Artis | Durasi |
 |:--:|---|---|:--:|
@@ -193,7 +193,7 @@ Playlist-Music-Struktur_Data/
 
 ---
 
-## 📊 Kompleksitas Algoritma
+## Kompleksitas Algoritma
 
 | Operasi | Kompleksitas Waktu |
 |---|---|
@@ -209,7 +209,7 @@ Playlist-Music-Struktur_Data/
 
 ---
 
-## 🧪 Pengujian
+## Pengujian
 
 Pengujian dilakukan dengan metode **Black Box Testing** terhadap 12 skenario:
 
@@ -232,7 +232,7 @@ Detail hasil pengujian dan tangkapan layar tersedia pada laporan (Bab IV).
 
 ---
 
-## 👥 Anggota Kelompok
+## Anggota Kelompok
 
 | Nama | NIM |
 |---|---|

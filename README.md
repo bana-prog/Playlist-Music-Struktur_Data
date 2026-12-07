@@ -93,8 +93,8 @@ xcode-select --install
 ### 2. Clone repositori
 
 ```bash
-git clone https://github.com/<username>/<nama-repositori>.git
-cd <nama-repositori>
+git clone https://github.com/bana-prog/Playlist-Music-Struktur_Data.git
+cd Playlist-Music-Struktur_Data
 ```
 
 > Ganti `<username>` dan `<nama-repositori>` sesuai repositori GitHub kamu.
@@ -161,7 +161,7 @@ Pilih menu:
 ## 📁 Struktur Folder
 
 ```
-<nama-repositori>/
+Playlist-Music-Struktur_Data/
 ├── strukdatplaylist.cpp      # Source code utama (seluruh program)
 ├── README.md                 # Dokumentasi proyek
 └── docs/

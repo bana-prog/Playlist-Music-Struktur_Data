@@ -97,7 +97,6 @@ git clone https://github.com/bana-prog/Playlist-Music-Struktur_Data.git
 cd Playlist-Music-Struktur_Data
 ```
 
-> Ganti `<username>` dan `<nama-repositori>` sesuai repositori GitHub kamu.
 
 ---
 
